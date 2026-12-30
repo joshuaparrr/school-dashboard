@@ -1,1 +1,1 @@
-# school-dashboard
+# school-dashboard.
